@@ -9,3 +9,5 @@ OAuth defines 4 Roles - Resource is the asset in dremio
 - Authorization Server - The server(OIDC) providing access token to the client after authenticating the resource owner and obtaining authorization 
 - Client - Application(Microservice) making the request for the resource on behalf of the resource owner with authorization from the resource owner - apigee
 
+
+
